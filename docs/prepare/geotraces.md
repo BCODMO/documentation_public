@@ -18,6 +18,8 @@ The GEOTRACES Data Management Committee has announced the planned release of the
 
 Because of the very large number of datasets being submitted for the IDP, **we encourage you to submit your datasets as soon as possible** to improve the chances that they are included in the IDP.
 
+More information on the timeline can be found at [https://www.geotraces.org/timeline-for-next-geotraces-intermediate-data-products/](https://www.geotraces.org/timeline-for-next-geotraces-intermediate-data-products/)
+
 ## How to submit GEOTRACES data to BCO-DMO
 
 ### Summary of steps
