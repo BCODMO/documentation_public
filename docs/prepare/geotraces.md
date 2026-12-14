@@ -28,6 +28,7 @@ Because of the very large number of datasets being submitted for the IDP, **we e
 * Do not alter the column headings / parameter names (i.e. keep the "barcodes" attached to the column names).&#x20;
 * For completeness, be sure to fill in the "Sample Metadata" sheet as well as the "Data" Sheet.
 * In the "Data" Sheet, be sure to fill in as many of the metdata columns as possible (e.g. Station ID, Event ID, Gear ID, Start and End Date and Time, Start and End Latitude and Longitude, Rosette Position, Sample ID, and Sample Depth). If these columns are not filled in, we will ask you to revise your data file, delaying the data publishing process.&#x20;
+* To increase efficiency, GEOTRACES recommends submitting your data to both BCO-DMO and GDAC simultaneously. Submissions can be made to GDAC using the BODC portal at [https://submit-data.bodc.ac.uk/](https://submit-data.bodc.ac.uk/).
 
 3. To submit the data files and metadata to BCO-DMO: Use the online submission tool at [https://submit.bco-dmo.org/](https://submit.bco-dmo.org/) to provide metadata and then upload your data file. Instructions on how to use this tool are on the "[Submitting Data](../contribute/submitting-data-with-submission-tool.md)" page.
 
