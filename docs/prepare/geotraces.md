@@ -32,7 +32,7 @@ Because of the very large number of datasets being submitted for the IDP, **we e
 
 3. To submit the data files and metadata to BCO-DMO: Use the online submission tool at [https://submit.bco-dmo.org/](https://submit.bco-dmo.org/) to provide metadata and then upload your data file. Instructions on how to use this tool are on the "[Submitting Data](../contribute/submitting-data-with-submission-tool.md)" page.
 
-If you have any questions about the process, please email [info@bco-dmo.org](mailto:info@bco-dmo.org).
+If you have any questions about the submission process in general, please email [info@bco-dmo.org](mailto:info@bco-dmo.org). GEOTRACES-specific questions may be sent to Shannon Rauch at [srauch@whoi.edu](mailto:srauch@whoi.edu).
 
 ### More details on DOoR
 
